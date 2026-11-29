@@ -1,0 +1,32 @@
+# Machine-local overrides and secrets (never commit)
+*.local
+.zshrc.local
+.bashrc.local
+.gitconfig.local
+.env
+.env.*
+!.env.example
+!*.local.example
+
+# Credentials & keys
+*.key
+*.pem
+*.p12
+id_rsa*
+id_ed25519*
+hosts.yml
+.npmrc
+.wakatime*.cfg
+
+# Shell histories & caches
+*_history
+.zcompdump*
+.lesshst
+
+# Editor swap files & OS cruft
+*.swp
+*.swo
+*.bak
+*~
+.DS_Store
+Thumbs.db

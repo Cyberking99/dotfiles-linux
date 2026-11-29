@@ -1,0 +1,10 @@
+{
+    "window.commandCenter": true,
+    "python.venvFolders": [
+        ".config/Cursor/User/globalStorage/ackeeblockchain.tools-for-solidity"
+    ],
+    "cursor.cpp.disabledLanguages": [
+        "markdown",
+        "plaintext"
+    ]
+}

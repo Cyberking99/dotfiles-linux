@@ -1,0 +1,16 @@
+# Optional Snap packages (run `./bootstrap.sh --snap` to install)
+# Format: <package> [flags]
+blender --classic
+brave
+bruno
+btop
+code --classic
+just --classic
+ngrok
+postman
+pycharm --classic
+spotify
+sublime-text --classic
+telegram-desktop
+vlc
+yq

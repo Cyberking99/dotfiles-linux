@@ -1,0 +1,14 @@
+# This is Git's per-user configuration file.
+[user]
+	name = Kefas Kingsley
+	email = kefasiceking@gmail.com
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[safe]
+	directory = /opt/lampp/htdocs
+[diff]
+	tool = smerge

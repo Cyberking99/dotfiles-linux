@@ -1,0 +1,14 @@
+# Core Ubuntu CLI packages installed by bootstrap.sh
+build-essential
+curl
+direnv
+gh
+git
+htop
+jq
+python3
+tree
+unzip
+wget
+zip
+zsh

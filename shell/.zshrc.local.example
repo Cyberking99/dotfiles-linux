@@ -1,0 +1,8 @@
+# Copy this file to ~/.zshrc.local for machine-specific secrets,
+# API keys, and private SSH aliases. ~/.zshrc.local is never tracked in Git.
+
+# Example API keys:
+# export OPENROUTER_API_KEY="your-key-here"
+
+# Example private SSH tunnels:
+# alias my-tunnel='ssh -L 8085:127.0.0.1:8081 user@your-host'
